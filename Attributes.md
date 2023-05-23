@@ -19,7 +19,7 @@ This page contains information on the attributes that you can use for your plugi
 | x | x | x |
 
 # Hidden Attributes
-Hidden Attributes are either disabled or unused, but can be re enabled via plugins. We have limited information, but based on the source code for TF2, this is the information.
+Hidden Attributes are either disabled or unused, but can be re enabled via plugins. Limited Info
 | Attribute Name | Description | Value Type | Notes |
 |:------:|:------:|:------:|:------:|
 | parachute disabled | Player cannot deploy parachute | integer | N/A |
