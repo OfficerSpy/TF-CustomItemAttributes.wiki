@@ -42,7 +42,9 @@ Hidden Attributes are either disabled or unused, but can be re enabled via plugi
 | extra damage on hit penalty | Each hit reduces damage | int | Likely doesn't work |
 | extra damage on hit | Each hit increases damage | int | N/A |
 | mod teleporter speed boost | When teleporting, player gets 4 seconds of speed boost | int | N/A |
-| set turn to ice | Dead ragdoll will turn into an ice statue | int | Likely doesn't work |
+| set turn to ice | Dead ragdoll will turn into an ice statue | int | Only works on feigned deaths from the Dead Ringer|
 | can breathe under water | Player cannot suffocate underwater | int | Won't take drowning damage |
 | cannot swim | Player cannot swim (?) | int | Prevents the player from swimming (?) |
 | swimming mastery | Player moves/swims faster in water | int | N/A |
+| ability doubletap teleport | player moves their teleporter with double tapped movement keys (?) | int | Likely doesn't work |
+| mod ignore resists absorbs | Ignores Battalion's Backup 35% damage reduction | int | Overall worse verison than `dmg pierces resists absorbs` attribute |
