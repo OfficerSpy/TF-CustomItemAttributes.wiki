@@ -48,3 +48,42 @@ Hidden Attributes are either disabled or unused, but can be re enabled via plugi
 | swimming mastery | Player moves/swims faster in water | int | N/A |
 | ability doubletap teleport | player moves their teleporter with double tapped movement keys (?) | int | Likely doesn't work |
 | mod ignore resists absorbs | Ignores Battalion's Backup 35% damage reduction | int | Overall worse verison than `dmg pierces resists absorbs` attribute |
+| scoreboard minigame | Players with this attribute will gain more points per kill, loses those points upon death| int | N/A |
+| wet immunity | Players is immune to soaked statuses | int | Immune to Water, Jarate, and Mad Milk (Water immunity to `Crits on Wet Players` attribute) |
+| ability master sniper | Alters Sniper's primary weapons to buffed | int | **Huntsman:** Reduces fire time to 40%/70%. **Sniper Rifles:** Reduces zoom time to 40%/70% and increases charge rate 50%/100% (Listed as 200%, but the game has a cap for 100%) |
+| last shot crits | Last shot in the magazine guarantee's a Critical hit | int | Spy Revolvers only |
+| keep disguise on attack | Player will not lose their disguise before attacking | int | Spy Revolvers only |
+| add give health to teammate on hit | With a melee weapon, hit any teammate to heal them, while exchanging your health | float | The value set determines how much health you will give to the teammate |
+| airblast functionality flags | Combination of flamethrower flags, used to limit airblast functionality. You have to add those numbers to enable specific functions (by default all are enabled) | int | **1** - Should push players, **2** - put out afterburn, **4** - reflect projectiles, **8** - stun players, **16** - disrupts players aim |
+| reverse airblast | Pulls the target towards the Player | int | Likely doesn't work |
+| mod minigun can holster while spinning | Unknown | int | N/A |
+| sapper deploy time | Unknown | float | N/A |
+| kill combo fire rate boost | On kill, give x% fire rate bonus, stacks up 3 times | float | The value set determines how much fire rate bonus the player receives. Killing different classes will reset the combo! |
+| mult dispenser rate | How fast/slow the dispenser should distribute ammo/health | float | Values above `1.0` will increase the rate, while values under `1.0` will decrease the rate that the dispenser will dispense |
+| mvm sentry ammo | Max ammo multiplier for Sentry Gun | float | Unused upgrade for the Engineer in MvM? |
+| build small sentries | Sentry is smaller, less health and less metal required to build | int | Unused / Alt attribute to mini sentry? |
+| mult teleporter recharge rate | Teleporter recharge multiplier | float | Likely supposed to be used way early before it was applied as levels for the teleporter |
+| disguise as dispenser on crouch | When crouching, the player will appear as a friendly Dispenser to Enemy players | int | Only applies to Spy |
+| ubercharge transfer | Unknown | float | N/A |
+| teleport instead of die | Upon death: teleport to spawn and get revived with 1 HP | float | The value set determines how much of a chance the player will be teleported to spawn |
+| mod projectile heat seek power | Unknown | float | Homing Projectile ? |
+| mult dmg vs same class | Player will deal x% damage on an enemy that's the same class as the player | float |  The value set determines how much percentage the damage will be |
+| uber on damage taken | Upon damage: player gains Über invincibility that will last for 3 seconds | float | The value set determines how much of a chance the player will gain Über invincibility |
+| mult dmgtaken from melee | Damage taken from Melee attacks | float | Values above `1.0` will increase the melee damage taken, while values under `1.0` will decrease the melee damage |
+| mult crit when health is below percent | Player is critboosted when below x% health | float | N/A |
+| penetration damage penalty | Penetrated players receive only x% damage | float | Bullets only. Can be damage bonus despite the name |
+| firing forward pull | Player is pushed x units and speed boosted when firing flamethrower | float | Limited by ground move speed |
+| mod soldier buff range | Increases/decreases the buff range from Soldier's backpack item | float | N/A |
+| mult rocketjump deploy time | Unknown | float | Possibly changes the weapon switch speed while rocket jumping? |
+| aoe heal chance | Upon damage: refire time * (x/60) % chance for aoe heal for 1s (24 hp healed total). use 60 for 100% chance on 1s refire time weapon, 600 for 0.1s | float | N/A |
+| crits on damage | Upon damage: refire time * (x/60) % chance for crit boost for 3s.  use 60 for 100% chance on 1s refire time weapon, 600 for 0.1s | float | N/A |
+| stun on damage | Upon damage: refire time * (x/60) % chance for stun for 3s. use 60 for 100% chance on 1s refire time weapon, 600 for 0.1s | float | N/A |
+| aoe blast on damage | Upon damage: refire time * (x/60) % chance for 100 hu blast that stuns players for 2 seconds and applies bleed. use 60 for 100% chance on 1s refire time weapon, 600 for 0.1s | float | N/A |
+| ubercharge ammo | Uses ÜberCharge as ammunition | float | Must be Medic and must be Syringe Gun |
+| mul nonrocketjump attackrate | Fire Rate multiplier when not rocket jumping | float | N/A |
+| mult dmg with reduced health | Grants up to x% damage bonus based on remaining health | float | Similar to the Equalizer? |
+| mult airblast primary refire time | Multiplier on how fast the player pyro can primary fire after airblasting | float | Unused Jungle Inferno attribute? |
+| mod flamethrower spinup time | Unknown | float | | N/A |
+| mult airblast cone scale | Player pushback cone scale | float | Doesn't work after Jungle Inferno? |
+| mult sniper charge per sec with enemy under crosshair | Sniper Rifle charge rate increases when crosshair is over enemy players | float | Capped at 200% |
+| sniper beep with enemy under crosshair | Alerts the player when a Sniper is directly looking at them while charging/scooped in| int | N/A |
