@@ -83,7 +83,7 @@ Hidden Attributes are either disabled or unused, but can be re enabled via plugi
 | mul nonrocketjump attackrate | Fire Rate multiplier when not rocket jumping | float | N/A |
 | mult dmg with reduced health | Grants up to x% damage bonus based on remaining health | float | Similar to the Equalizer? |
 | mult airblast primary refire time | Multiplier on how fast the player pyro can primary fire after airblasting | float | Unused Jungle Inferno attribute? |
-| mod flamethrower spinup time | Unknown | float | | N/A |
+| mod flamethrower spinup time | Unknown | float | N/A |
 | mult airblast cone scale | Player pushback cone scale | float | Doesn't work after Jungle Inferno? |
 | mult sniper charge per sec with enemy under crosshair | Sniper Rifle charge rate increases when crosshair is over enemy players | float | Capped at 200% |
 | sniper beep with enemy under crosshair | Alerts the player when a Sniper is directly looking at them while charging/scooped in| int | N/A |
