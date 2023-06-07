@@ -18,7 +18,6 @@ This page contains information on the attributes that you can use for your plugi
 | custom weapon fire sound | Custom weapon fire sound | string | Does not work for the weapon owner |
 | custom impact sound | Custom sound played when a rocket / projectile / bullet hits something | string | N/A |
 | custom weapon reload sound | Custom weapon reload sound | string | N/A |
-| set weapon model | Weapon uses a custom model | string | Changes Worldmodel and Viewmodel |
 | mult stun resistance | Stun and slow multiplier | float | Value 0 for stun immunity |
 | mult step height | Allows the player to not have the need to jump to get to an elevated surface on map geometry | float | Step height multiplier `(x * 18hu)`; x = the float value |
 | cannot be sapped | Bots cannot be sapped by the Spy's Sapper | int | MvM only, TFBot only |
