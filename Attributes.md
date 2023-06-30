@@ -28,8 +28,8 @@ This page contains information on the attributes that you can use for your plugi
 | mult dmg vs giants | Damage multiplier vs Giants | float | MvM only or any plugin that makes use of the `m_bIsMiniBoss` netprop |
 | mult projectile scale | Changes the model scale of the projectile | float | N/A |
 | is dropped weapon | This weapon is dropped upon death | int | MvM disables this feature, likely due to that players could potentially pick up Robot weapons with their attributes |
-| projectile sound | Changes the projectile sound | int | N/A |
-| custom hit sound | Changes the hit sound | int | N/A |
+| projectile sound | Changes the projectile sound | string | N/A |
+| custom hit sound | Changes the hit sound | string | N/A |
 
 # Hidden Attributes
 Hidden Attributes are either disabled or unused, but can be re enabled via plugins. Limited Info
