@@ -30,6 +30,15 @@ This page contains information on the attributes that you can use for your plugi
 | is dropped weapon | This weapon is dropped upon death | int | MvM disables this feature, likely due to that players could potentially pick up Robot weapons with their attributes |
 | projectile sound | Changes the projectile sound | string | N/A |
 | custom hit sound | Changes the hit sound | string | N/A |
+| projectile acceleration | _TBD_ | float | |
+| projectile gravity | _TBD_ | float | |
+| mod projectile heat aim error | _TBD_ | float | |
+| mod projectile heat aim time | _TBD_ | float | |
+| mod projectile heat aim start time | _TBD_ | float | |
+| projectile acceleration time | _TBD_ | float | |
+| projectile acceleration start time | _TBD_ | float | |
+| mod projectile heat follow crosshair | _TBD_ | integer | |
+| mod projectile heat no predict target speed | _TBD_ | integer | |
 
 # Hidden Attributes
 Hidden Attributes are either disabled or unused, but can be re enabled via plugins. Limited Info
