@@ -39,6 +39,9 @@ This page contains information on the attributes that you can use for your plugi
 | projectile acceleration start time | _TBD_ | float | |
 | mod projectile heat follow crosshair | _TBD_ | integer | |
 | mod projectile heat no predict target speed | _TBD_ | integer | |
+| projectile gravity native | Change a projectile's gravity | float | |
+| cannot taunt | The player is never allowed to taunt at all | integer | |
+| always allow taunt | _TBD_ | integer | |
 
 # Hidden Attributes
 Hidden Attributes are either disabled or unused, but can be re enabled via plugins. Limited Info
