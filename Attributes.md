@@ -42,6 +42,11 @@ This page contains information on the attributes that you can use for your plugi
 | projectile gravity native | Change the projectile's gravity | float | |
 | cannot taunt | The player is not allowed to taunt at all | integer | |
 | always allow taunt | _TBD_ | integer | |
+| kb fall min velocity | Minimum fall speed to trigger fall knockback | float | |
+| kb fall stun time | Stun duration for players hit by fall knockback | float | |
+| kb fall damage | Damage applied to players hit by fall knockback | float | |
+| kb fall force | Push force applied to players hit by fall knockback | float | |
+| kb fall radius | Range players can be affected by fall knockback | float | |
 
 # Hidden Attributes
 Hidden Attributes are either disabled or unused, but can be re enabled via plugins. Limited Info
